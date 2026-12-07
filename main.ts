@@ -1,0 +1,5 @@
+import { mkdirSync as mkDirXmas, writeFileSync as putFileXmas } from "node:fs";
+const outDirXmas = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const entryXmas = "Flows, not halving supply, set the Christmas price. Issuance is ~450 BTC/day (~$21M at $47,013); the $536M spot ETF outflow on 4 Dec equaled 25 days of new supply, after a record -$6.2B November. Yet sellers are tiring: the 5 Dec flush to $40,833 met a higher low at $42,939 on 6 Dec (close $47,201), with $148.5M of shorts liquidated in 24h. The 9 Dec Fed hike is 95.6% priced (25bp to 4.00–4.25%), so a dot plot holding September's 4.1% end-2027 median brings relief into thin holiday liquidity; CPI on 10 Dec is the last gate. Realized price $52,462 is the magnet; above $50,000 opens $55,000–$60,000. Call: BTC $53,000 on Christmas Day, range $48,000–$58,000, 55% confidence. Wrong if BTC closes below $42,939, ETF outflows stay above $300M/day past 11 Dec, or the end-2027 dot exceeds 4.4%.";
+mkDirXmas(outDirXmas, { recursive: true });
+putFileXmas(outDirXmas + "/entry.txt", entryXmas);
